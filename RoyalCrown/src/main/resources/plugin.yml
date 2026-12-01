@@ -1,0 +1,22 @@
+name: RoyalCrown
+version: 1.0.0
+main: com.example.royalcrown.RoyalCrownPlugin
+api-version: '1.21'
+commands:
+  incorona:
+    description: Assegna la corona a un giocatore
+    usage: /incorona <giocatore>
+    permission: royalcrown.admin
+  proclama:
+    description: Invia un proclama reale a tutto il server
+    usage: /proclama <messaggio>
+  tributo:
+    description: Dona l'oggetto in mano alla Cassa Reale
+    usage: /tributo
+  tesoro:
+    description: Apre la Cassa Reale (solo per il Re)
+    usage: /tesoro
+permissions:
+  royalcrown.admin:
+    description: Permesso per incoronare un giocatore
+    default: op
